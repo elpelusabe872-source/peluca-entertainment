@@ -1,0 +1,24 @@
+
+content:
+  - name: novedades
+    label: Novedades y lanzamientos
+    type: collection
+    path: novedades
+    filename: "{primary}.md"
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: juego
+        label: Videojuego
+        type: string
+      - name: fecha
+        label: Fecha de lanzamiento
+        type: string
+      - name: estado
+        label: Estado
+        type: string
+      - name: body
+        label: Descripción
+        type: rich-text
+        
